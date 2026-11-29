@@ -13,6 +13,7 @@ pipeline {
                 sh '''
                 echo 'Hello World'
                 node -v
+                npm install
                 npm run build
                 '''
             }
